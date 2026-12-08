@@ -1,6 +1,6 @@
 I am a Ph.D. candidate in Civil Engineering (Transportation) and a Graduate Research Assistant at the [Transportation Research Center for Livable Communities (TRCLC)](https://wmich.edu/transportationcenter) at Western Michigan University.
 
-My research explores transportation systems through statistical modeling, geospatial data science, machine learning, network analysis, and traffic simulation. My current research focuses on transportation safety, public transit systems, transit-oriented development, GeoAI, and transportation digital twins. My research publications are available on [Google Scholar](https://scholar.google.com/citations?user=_db3fRkAAAAJ&hl=en).
+My research explores transportation systems through statistical modeling, geospatial data science, machine learning, network analysis, and traffic simulation. My current research focuses on transportation safety, public transit systems, transit-oriented development, GeoAI, and transportation digital twins. More information about my research and projects is available on my [personal website](https://norrannovat.github.io/), and my publications can be accessed through [Google Scholar](https://scholar.google.com/citations?user=_db3fRkAAAAJ&hl=en).
 
 I am particularly interested in developing data-driven methodologies and computational tools to address transportation planning, mobility, and safety challenges in both developed and developing countries.
 
